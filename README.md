@@ -1,7 +1,76 @@
-# wechat-content-skills
+# 微信内容技能库（wechat-content-skills）
 
-A collection of skills for WeChat content creation.
+这是一个专门面向**微信公众号内容创作**的技能仓库，目标不是简单“让 AI 写字”，而是把公众号内容生产拆成可复用、可迭代、可扩展的工作流。
 
-## Included Skills
+## 当前已包含技能
 
-- `wechat-viral-article-gen` — Generate WeChat public account articles with viral potential by focusing on angle selection, structure, emotional hooks, title strategy, revision, and post-write analysis.
+### 1. wechat-viral-article-gen
+用于生成具有**爆款潜力**的微信公众号文章。
+
+它的核心思路不是直接开写，而是先做：
+- 赛道判断
+- 选题与切入角度设计
+- 情绪点与传播点分析
+- 文章结构规划
+- 正文生成
+- 标题生成
+- 改稿 / 精写
+- 成稿分析
+
+## 适用场景
+
+适合以下内容创作需求：
+- 公众号热点评论
+- 娱乐八卦类文章
+- 人物故事类文章
+- 成长 / 认知类文章
+- 职场 / 赚钱类文章
+- AI / 科技趋势类文章
+- 行业观察类文章
+
+## 仓库结构
+
+```text
+wechat-content-skills/
+├── README.md
+└── wechat-viral-article-gen/
+    ├── SKILL.md
+    └── references/
+        └── wechat-viral-formulas.md
+```
+
+## 当前版本能力
+
+### 已实现
+- 选题模式（先找角度，不直接写）
+- 大纲模式（先搭结构，再写正文）
+- 正文模式（按赛道生成）
+- 标题模式（正文后出标题）
+- 改稿 / 精写
+- 成稿分析
+- 风格控制
+- 开头钩子 / 标题公式 / 结尾互动模板 / 赛道结构模板
+
+### 下一步计划
+- 增加“输入爆款文章链接 → 自动拆解结构”的能力
+- 增加“配图提示词联动”能力
+- 增加更多公众号赛道模板
+- 增加真实案例与测试样例
+
+## 设计原则
+
+1. **先分析，再生成**
+2. **先结构，再正文**
+3. **先正文，再标题**
+4. **局部精修，而不是整篇重写**
+5. **强调人味、立场、冲突、情绪、互动感**
+
+## 说明
+
+这个仓库适合持续迭代。后续可以继续加入：
+- 爆文拆解技能
+- 标题优化技能
+- 配图联动技能
+- 小红书 / 视频号内容改写技能
+
+如果你也在研究 AI + 内容工作流，这个仓库会很适合继续扩展。
